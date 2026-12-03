@@ -1,15 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_palindrome() {
-    std::string text = "level";
-    bool palindrome = true;
-    for (std::size_t i = 0; i < text.size() / 2; ++i) {
-        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
-    }
-    (void)palindrome;
-}
-
 void mod_cycle() {
     int acc = 0;
     for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
@@ -30,19 +21,14 @@ void half_value() {
 }
 
 extern "C" int verdant_fjord();
-extern "C" void ivory_ripple();
 extern "C" void cobalt_hollow();
-extern "C" void clever_delta();
-extern "C" void golden_spruce();
+extern "C" void mellow_marble();
 
 int main() {
-    is_palindrome();
     mod_cycle();
     binomial_small();
     half_value();
-    ivory_ripple();
     cobalt_hollow();
-    clever_delta();
-    golden_spruce();
+    mellow_marble();
     return verdant_fjord();
 }
